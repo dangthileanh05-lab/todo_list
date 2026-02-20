@@ -1,0 +1,33 @@
+[
+    {
+        "_id": { "$oid": "65d0f2b1b1b1b1b1b1b1b1b1" },
+        "title": "Học NodeJS",
+        "description": "Học cơ bản về NodeJS",
+        "createdAt": { "$date": "2026-02-13T08:00:00Z" },
+        "users": [{ "$oid": "65d0f1a2a2a2a2a2a2a2a2a2" }],
+        "doneBy": [{ "$oid": "65d0f1a2a2a2a2a2a2a2a2a2" }],
+        "done": true,
+        "doneAt": { "$date": "2026-02-20T09:00:00Z" }
+    },
+    {
+        "_id": { "$oid": "65d0f2b2b2b2b2b2b2b2b2b2" },
+        "title": "Viết báo cáo",
+        "description": "Báo cáo tuần",
+        "createdAt": { "$date": "2026-02-20T09:00:00Z" },
+        "users": [{ "$oid": "65d0f1a3a3a3a3a3a3a3a3a3" }],
+        "doneBy": [],
+        "done": false
+    },
+    {
+        "_id": { "$oid": "65d0f2b3b3b3b3b3b3b3b3b3" },
+        "title": "Phân quyền hệ thống",
+        "description": "Admin phân quyền cho user",
+        "createdAt": { "$date": "2026-02-13T10:00:00Z" },
+        "users": [
+            { "$oid": "65d0f1a1a1a1a1a1a1a1a1a1" },
+            { "$oid": "65d0f1a2a2a2a2a2a2a2a2a2" }
+        ],
+        "doneBy": [],
+        "done": false
+    }
+]
